@@ -2,3 +2,4 @@
 /Scratch/*
 !/Scratch/.gitkeep
 .DS_Store
+.vscode
