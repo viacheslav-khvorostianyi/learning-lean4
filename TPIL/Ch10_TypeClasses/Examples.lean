@@ -1,0 +1,12 @@
+/-!
+# Type Classes — examples
+
+Retype the book's examples here and experiment with them.
+Book: https://leanprover.github.io/theorem_proving_in_lean4/ (chapter "Type Classes")
+-/
+
+namespace Ch10.Examples
+
+-- Start typing examples from the chapter below.
+
+end Ch10.Examples

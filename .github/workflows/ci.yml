@@ -1,0 +1,21 @@
+name: Lean build
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: leanprover/lean-action@v1
+        with:
+          # No Mathlib dependency, so skip the cache download step.
+          use-mathlib-cache: false
+      - name: Count remaining sorries
+        run: |
+          echo "Remaining sorry placeholders per chapter:"
+          for d in TPIL/*/; do
+            printf '%-40s %s\n' "$d" "$(grep -rwo sorry "$d" | wc -l)"
+          done

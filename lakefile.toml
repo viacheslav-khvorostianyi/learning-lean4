@@ -1,0 +1,6 @@
+name = "learning-lean"
+version = "0.1.0"
+defaultTargets = ["TPIL"]
+
+[[lean_lib]]
+name = "TPIL"
